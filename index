@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية — حرب الدفتر | Privacy Policy — Notebook War</title>
+  <style>
+    :root {
+      --paper: #fbf7ea;
+      --card: #fffdf4;
+      --ink: #2348b5;
+      --pencil: #3a3a44;
+      --soft: #6a6a78;
+      --red: #d13a3a;
+      --yellow: #ffd94a;
+      --rule: #d5e4f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background-color: var(--paper);
+      background-image: repeating-linear-gradient(to bottom,
+          transparent 0px,
+          transparent 31px,
+          var(--rule) 31px,
+          var(--rule) 32px);
+      color: var(--pencil);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 2.5px solid var(--pencil);
+      border-radius: 10px;
+      box-shadow: 6px 8px 0 rgba(58, 58, 68, 0.16);
+      padding: 28px 24px 36px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px dashed var(--rule);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.7rem;
+    }
+
+    .lang-btn {
+      background: var(--yellow);
+      color: var(--pencil);
+      border: 2px solid var(--pencil);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 2px 3px 0 rgba(58, 58, 68, 0.2);
+    }
+
+    .lang-btn:hover {
+      filter: brightness(0.97);
+    }
+
+    .meta {
+      color: var(--soft);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: var(--ink);
+      font-size: 1.2rem;
+      margin: 24px 0 8px;
+      border-inline-start: 4px solid var(--red);
+      padding-inline-start: 10px;
+    }
+
+    p,
+    li {
+      font-size: 1rem;
+      margin: 6px 0;
+    }
+
+    ul {
+      padding-inline-start: 22px;
+    }
+
+    a {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .box {
+      background: #f8f4e3;
+      border: 1.5px solid var(--pencil);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 14px;
+      border-top: 1.5px solid var(--rule);
+      color: var(--soft);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <h1 id="page-title">سياسة الخصوصية — لعبة «حرب الدفتر»</h1>
+      <button class="lang-btn" id="toggle-lang" type="button">English</button>
+    </div>
+
+    <!-- النسخة العربية -->
+    <section id="sec-ar" lang="ar" dir="rtl">
+      <p class="meta">
+        <strong>التطبيق:</strong> حرب الدفتر (Notebook War) — معرّف الحزمة: <code>com.notebookwar.game</code><br>
+        <strong>آخر تحديث:</strong> 26 ديسمبر 2026
+      </p>
+
+      <p>
+        نحن نحترم خصوصيتك ونلتزم بحماية بياناتك. توضّح سياسة الخصوصية هذه كيفية تعامل لعبة
+        <strong>«حرب الدفتر» (Notebook War)</strong> مع البيانات عند استخدامك للتطبيق على أجهزة أندرويد.
+      </p>
+
+      <h2>1. البيانات التي نجمعها مباشرةً</h2>
+      <p>
+        لا تتطلب لعبة «حرب الدفتر» إنشاء حساب أو تسجيل دخول، ولا نقوم نحن (مطوّرو اللعبة) بجمع أو تخزين أي
+        معلومات شخصية تعريفية عنك (مثل الاسم أو البريد الإلكتروني أو رقم الهاتف أو الصور) على خوادم خارجية.
+      </p>
+      <p>
+        يتم حفظ تقدّمك في اللعب (المراحل المفتوحة، النجوم، الإعدادات مثل اللغة والصوت والاهتزاز، وإحصائيات اللعب)
+        <strong>محلياً على جهازك فقط</strong> باستخدام التخزين المحلي للتطبيق، ويمكنك مسح تقدّمك في أي وقت من داخل قائمة
+        «الإعدادات».
+      </p>
+
+      <h2>2. الإعلانات وخدمات الأطراف الثالثة (Google AdMob)</h2>
+      <p>
+        تستخدم اللعبة خدمة <strong>Google AdMob</strong> (من شركة Google LLC) لعرض إعلانات بينية وإعلانات مكافأة
+        اختيارية لدعم تطوير اللعبة مجاناً.
+      </p>
+      <div class="box">
+        <strong>قد تجمع حزمة Google Mobile Ads SDK وتشارك البيانات التالية لأغراض الإعلانات، وقياس الأداء، ومنع
+          الاحتيال:</strong>
+        <ul>
+          <li><strong>الموقع الجغرافي التقريبي:</strong> يُستنتج من عنوان IP لعرض إعلانات مناسبة إقليمياً ومنع الاحتيال.
+          </li>
+          <li><strong>معرّفات الجهاز أو المعرّفات الأخرى:</strong> مثل معرّف الإعلان في أندرويد (Advertising ID) ومعرّف
+            مجموعة التطبيقات (App Set ID).</li>
+          <li><strong>النشاط داخل التطبيق:</strong> التفاعلات المرتبطة بالإعلانات مثل مرات الظهور والنقر.</li>
+          <li><strong>معلومات التطبيق وأداؤه:</strong> سجلّات الأعطال والتشخيصات التقنية المتعلقة بأداء الإعلانات.</li>
+        </ul>
+      </div>
+      <p>
+        تُشَفَّر جميع البيانات التي تنقلها حزمة Google AdMob أثناء النقل عبر بروتوكول HTTPS/TLS.
+        لمعرفة المزيد حول كيفية استخدام Google للبيانات، يمكنك مراجعة:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية
+            Google</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank"
+            rel="noopener noreferrer">كيف تستخدم Google المعلومات من التطبيقات التي تستفيد من خدماتها</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">سياسات
+            Google AdMob</a></li>
+      </ul>
+
+      <h2>3. خياراتك والتحكّم في خصوصية الإعلانات (GDPR / UMP)</h2>
+      <ul>
+        <li>للمستخدمين في المنطقة الاقتصادية الأوروبية والمملكة المتحدة، تعرض اللعبة نموذج موافقة Google UMP عند الحاجة،
+          ويمكنك تعديل تفضيلاتك في أي وقت من داخل اللعبة عبر <strong>الإعدادات ← خصوصية الإعلانات</strong>.</li>
+        <li>يمكنك أيضاً إعادة تعيين معرّف الإعلان أو حذفه من إعدادات جهاز Android لديك: <em>الإعدادات ← Google ←
+            الإعلانات</em>.</li>
+      </ul>
+
+      <h2>4. خصوصية الأطفال</h2>
+      <p>
+        تلتزم اللعبة بتصنيف المحتوى الإعلاني العام (General) المناسب لجميع الأعمار، ولا نجمع عمداً أي بيانات شخصية من
+        الأطفال دون سن 13 عاماً. إذا كنت ولي أمر وتعتقد أن طفلك قد قدّم بيانات شخصية، يُرجى التواصل معنا وسنتخذ الإجراء
+        اللازم فوراً.
+      </p>
+
+      <h2>5. أمان البيانات والاحتفاظ بها</h2>
+      <p>
+        لا نحتفظ بأي قاعدة بيانات للمستخدمين على خوادمنا. تبقى بيانات حفظ اللعبة على جهازك فقط وتُحذف تلقائياً عند إلغاء
+        تثبيت التطبيق أو مسح بياناته. أما البيانات التي تعالجها Google AdMob فتخضع لسياسات الاحتفاظ والأمان الخاصة بشركة
+        Google.
+      </p>
+
+      <h2>6. التغييرات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تعديل على هذه الصفحة مع تحديث تاريخ «آخر تحديث» في
+        الأعلى.
+      </p>
+
+      <h2>7. التواصل معنا</h2>
+      <p>
+        إذا كان لديك أي استفسار أو طلب يتعلق بسياسة الخصوصية، يمكنك التواصل معنا عبر البريد الإلكتروني:<br>
+        <strong>البريد الإلكتروني:</strong> <a href="xperiamoula2000@gmail.com">xperiamoula2000@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- English Version -->
+    <section id="sec-en" lang="en" dir="ltr" class="hidden">
+      <p class="meta">
+        <strong>App:</strong> Notebook War (حرب الدفتر) — Package ID: <code>com.notebookwar.game</code><br>
+        <strong>Last Updated:</strong> December 26, 2026
+      </p>
+
+      <p>
+        We respect your privacy and are committed to protecting it. This Privacy Policy explains how
+        <strong>Notebook War</strong> handles data when you play the game on Android devices.
+      </p>
+
+      <h2>1. Data We Collect Directly</h2>
+      <p>
+        Notebook War does not require account registration or login. We (the developers) do not directly collect,
+        store, or transmit personally identifiable information (such as your name, email address, phone number, or
+        photos)
+        to external servers.
+      </p>
+      <p>
+        Your game progress (unlocked levels, earned stars, preferences such as language, audio, and haptics, and
+        gameplay stats)
+        is stored <strong>locally on your device only</strong>. You can reset your progress at any time from the in-game
+        Settings menu.
+      </p>
+
+      <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+      <p>
+        Notebook War uses <strong>Google AdMob</strong> (provided by Google LLC) to display interstitial and optional
+        rewarded ads so the game can remain free to play.
+      </p>
+      <div class="box">
+        <strong>The Google Mobile Ads SDK may collect and share the following data for advertising, analytics, and fraud
+          prevention:</strong>
+        <ul>
+          <li><strong>Approximate Location:</strong> Inferred from IP address to serve relevant ads and prevent fraud.
+          </li>
+          <li><strong>Device or Other IDs:</strong> Such as the Android Advertising ID and App Set ID.</li>
+          <li><strong>App Activity:</strong> Ad-related interactions such as ad impressions and clicks.</li>
+          <li><strong>App Info &amp; Performance:</strong> Crash logs and technical diagnostics related to ad delivery.
+          </li>
+        </ul>
+      </div>
+      <p>
+        All data transmitted by the Google Mobile Ads SDK is encrypted in transit using HTTPS/TLS.
+        To learn more about how Google processes data, please review:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy
+            Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank"
+            rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google
+            AdMob Policies</a></li>
+      </ul>
+
+      <h2>3. Your Choices &amp; Ad Privacy Controls (GDPR / UMP)</h2>
+      <ul>
+        <li>For users in the EEA and UK, the app presents Google's User Messaging Platform (UMP) consent form when
+          required. You can update your preferences at any time inside the app via <strong>Settings → Ad
+            Privacy</strong>.</li>
+        <li>You may also reset or delete your Advertising ID in your Android device settings under <em>Settings → Google
+            → Ads</em>.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        We configure ad requests with a General (G) maximum ad content rating suitable for broad audiences, and we do
+        not knowingly collect personal information from children under 13. If you are a parent or guardian and believe
+        your child has provided personal data, please contact us and we will take immediate action.
+      </p>
+
+      <h2>5. Data Security &amp; Retention</h2>
+      <p>
+        We do not maintain user databases on external servers. Local save data remains solely on your device and is
+        removed when you uninstall the app or clear its storage. Data processed by Google AdMob is governed by Google's
+        security and retention policies.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated
+        “Last Updated” date above.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy, please contact us at:<br>
+        <strong>Email:</strong> <a href="mailto:xperiamoula2000@gmail.com">xperiamoula2000@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      Notebook War (حرب الدفتر) — <code>com.notebookwar.game</code>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-lang');
+      var ar = document.getElementById('sec-ar');
+      var en = document.getElementById('sec-en');
+      var title = document.getElementById('page-title');
+      var isEn = /[?&]lang=en\b/i.test(location.search);
+
+      function apply() {
+        document.documentElement.lang = isEn ? 'en' : 'ar';
+        document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+        ar.classList.toggle('hidden', isEn);
+        en.classList.toggle('hidden', !isEn);
+        title.textContent = isEn ? 'Privacy Policy — Notebook War' : 'سياسة الخصوصية — لعبة «حرب الدفتر»';
+        btn.textContent = isEn ? 'العربية' : 'English';
+      }
+
+      btn.addEventListener('click', function () {
+        isEn = !isEn;
+        apply();
+      });
+      apply();
+    })();
+  </script>
+</body>
+
+</html>
